@@ -5,13 +5,13 @@
   "description": "Zero-config local proxy and split-route checker for developer tools.",
   "license": "MIT",
   "author": "",
-  "homepage": "https://github.com/EcoITECH/proxy-flow#readme",
+  "homepage": "https://github.com/EveChee/proxy-flow#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/EcoITECH/proxy-flow.git"
+    "url": "git+https://github.com/EveChee/proxy-flow.git"
   },
   "bugs": {
-    "url": "https://github.com/EcoITECH/proxy-flow/issues"
+    "url": "https://github.com/EveChee/proxy-flow/issues"
   },
   "keywords": [
     "proxy",
