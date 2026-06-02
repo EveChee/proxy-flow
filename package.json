@@ -1,0 +1,48 @@
+{
+  "name": "proxy-flow",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Zero-config local proxy and split-route checker for developer tools.",
+  "license": "MIT",
+  "author": "",
+  "homepage": "https://github.com/EcoITECH/proxy-flow#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EcoITECH/proxy-flow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EcoITECH/proxy-flow/issues"
+  },
+  "keywords": [
+    "proxy",
+    "vpn",
+    "clash",
+    "mihomo",
+    "v2rayn",
+    "shadowsocks",
+    "tun",
+    "cursor",
+    "claude",
+    "openai"
+  ],
+  "main": "server.js",
+  "bin": {
+    "proxy-flow": "bin/proxy-flow.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "public/",
+    "server.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node bin/proxy-flow.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

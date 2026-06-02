@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Proxy Flow</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Proxy Flow</p>
+          <h1>分流仪表盘</h1>
+        </div>
+        <button id="refreshButton" class="refresh" type="button" title="刷新检测">
+          <span class="refresh-icon">↻</span>
+          <span>刷新</span>
+        </button>
+      </header>
+
+      <section class="summary-grid" aria-label="运行状态">
+        <div class="metric" id="metricRoute">
+          <span class="metric-label">路由</span>
+          <strong>检测中</strong>
+          <small>--</small>
+        </div>
+        <div class="metric" id="metricTun">
+          <span class="metric-label">TUN</span>
+          <strong>检测中</strong>
+          <small>--</small>
+        </div>
+        <div class="metric" id="metricProxy">
+          <span class="metric-label">代理出口</span>
+          <strong>检测中</strong>
+          <small>--</small>
+        </div>
+        <div class="metric" id="metricSystem">
+          <span class="metric-label">系统代理</span>
+          <strong>检测中</strong>
+          <small>--</small>
+        </div>
+      </section>
+
+      <section class="flow-panel">
+        <div class="flow-stage">
+          <span>应用 / 网站</span>
+          <b id="appCount">--</b>
+        </div>
+        <div class="flow-rail">
+          <span></span>
+          <i></i>
+        </div>
+        <div class="flow-stage">
+          <span>系统代理 / TUN</span>
+          <b id="captureState">--</b>
+        </div>
+        <div class="flow-rail">
+          <span></span>
+          <i></i>
+        </div>
+        <div class="flow-stage">
+          <span>代理路由</span>
+          <b id="routeState">--</b>
+        </div>
+        <div class="split">
+          <div class="route-block direct">
+            <span>DIRECT</span>
+            <strong id="directCount">0</strong>
+          </div>
+          <div class="route-block proxy">
+            <span>PROXY</span>
+            <strong id="proxyCount">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="target-section">
+        <div class="section-title">
+          <h2>站点探测</h2>
+          <span id="lastUpdated">--</span>
+        </div>
+        <div class="target-grid" id="targetGrid"></div>
+      </section>
+
+      <section class="details-grid">
+        <div class="detail-panel">
+          <h2>进程</h2>
+          <div id="processList" class="process-list"></div>
+        </div>
+        <div class="detail-panel">
+          <h2>规则</h2>
+          <div id="ruleList" class="rule-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
